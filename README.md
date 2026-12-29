@@ -39,3 +39,8 @@ Desenvolvedor Java focado no ecossistema **Spring**, atuando no desenvolvimento 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+**IA & Automação (Estudos / Projetos)**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![IA & Agentes](https://img.shields.io/badge/Agentes_de_IA_(Agno)-6E44FF?style=flat-square)
